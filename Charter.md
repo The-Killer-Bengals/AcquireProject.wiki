@@ -1,4 +1,3 @@
-# Charter
 
 ## Project Summary
 
