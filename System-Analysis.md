@@ -10,6 +10,7 @@
 |                                      | 4) System creates player accounts, gives each player $6,000, creates a blank game board, decides who goes first, gives each player 6 starting tiles |
 
 
+### Buying Stock
 
 | Actions Performed by the Actor                      | Responses from the System                                                                                      |
 |-----------------------------------------------------|----------------------------------------------------------------------------------------------------------------|
