@@ -42,3 +42,14 @@
 | 1) User requests to draw stock |                                    |
 |                                | 2) System gives User an available random tile |
 |                                | 3) System ends User's turn         |
+
+
+### Ending the Game
+
+| Actions by User                                       | Actions by System                                                                        |
+|-------------------------------------------------------|------------------------------------------------------------------------------------------|
+|                                                       | 1) System recognizes that User has at least 41 tiles                                     |
+|                                                       | 2) System prompts User if they would like to end the game                                |
+| 3) If User answers in the affirmative or the negative |                                                                                          |
+|                                                       | 4) If User answered in the affirmative, end the game. If negative, System continues game |
+|                                                       |                                                                                          |
