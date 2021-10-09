@@ -21,4 +21,15 @@
 |                                                     | 5.) If request is valid and user has enough funds, System gives User requested stock                           |
 |                                                     | 6.) If purchases this turn are less than 3 stocks, System requests if User would like to make another purchase |
 | 7.) User answers in the affirmative or the negative |                                                                                                                |
-|                                                     | 8.) If User answers in affirmative, System goes back to Step 2.)                                               |                                           
+|                                                     | 8.) If User answers in affirmative, System goes back to Step 2.)                                               |
+
+
+### Founding a New Chain
+
+| Actions By Actor                                   | Actions By System                                                              |
+|----------------------------------------------------|---------------------------------------------------------------------------------|
+| 1) User places tile next to one that is alone      |                                                                                 |
+|                                                    | 2) Prompt user for choice of hotel chain from the chain choices still available |
+| 3) User chooses a chain from the selection offered |                                                                                 |
+|                                                    | 4) Put chain marker onto tile just played to mark the chain                     |
+|                                                    | 5)System gives user a free stock of the hotel chain just made                   |                                     
