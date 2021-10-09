@@ -54,7 +54,7 @@
 |                                                       | 4) If User answered in the affirmative, end the game. If negative, System continues game |  
 
 
-##Business Rules
+## Business Rules
 | Business Rules                                                                                                    |
 |-------------------------------------------------------------------------------------------------------------------|
 | 1) If a player places a tile that does not perform a merge, grow a chain, or found a chain no effect takes place. |
