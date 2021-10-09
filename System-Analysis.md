@@ -12,7 +12,7 @@
 
 ### Buying Stock
 
-| Actions Performed by the Actor                      | Responses from the System                                                                                      |
+| Actions by Actor                      | Actions by System                                                                                      |
 |-----------------------------------------------------|----------------------------------------------------------------------------------------------------------------|
 | 1.) User attempts to buy stock                      |                                                                                                                |
 |                                                     | 2.) System brings up reference chart                                                                           |
