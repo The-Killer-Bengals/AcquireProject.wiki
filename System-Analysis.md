@@ -26,7 +26,7 @@
 
 ### Founding a New Chain
 
-| Actions By Actor                                   | Actions By System                                                              |
+| Actions By User                                  | Actions By System                                                              |
 |----------------------------------------------------|---------------------------------------------------------------------------------|
 | 1) User places tile next to one that is alone      |                                                                                 |
 |                                                    | 2) Prompt user for choice of hotel chain from the chain choices still available |
