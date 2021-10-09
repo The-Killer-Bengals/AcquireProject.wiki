@@ -51,5 +51,4 @@
 |                                                       | 1) System recognizes that User has at least 41 tiles                                     |
 |                                                       | 2) System prompts User if they would like to end the game                                |
 | 3) If User answers in the affirmative or the negative |                                                                                          |
-|                                                       | 4) If User answered in the affirmative, end the game. If negative, System continues game |
-|                                                       |                                                                                          |
+|                                                       | 4) If User answered in the affirmative, end the game. If negative, System continues game |                                                                               
