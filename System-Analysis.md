@@ -21,4 +21,12 @@
 |                                                     | 5.) If request is valid and user has enough funds, System gives User requested stock                           |
 |                                                     | 6.) If purchases this turn are less than 3 stocks, System requests if User would like to make another purchase |
 | 7.) User answers in the affirmative or the negative |                                                                                                                |
-|                                                     | 8.) If User answers in affirmative, System goes back to Step 2.)                                               |                                           
+|                                                     | 8.) If User answers in affirmative, System goes back to Step 2.)                                               |            
+                               
+
+### Drawing Tiles
+| Actions by User                | Actions by System                  |
+|--------------------------------|------------------------------------|
+| 1) User requests to draw stock |                                    |
+|                                | 2) System gives User a random tile |
+|                                | 3) System ends User's turn         |
