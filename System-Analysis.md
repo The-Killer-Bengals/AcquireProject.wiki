@@ -32,4 +32,14 @@
 |                                                    | 2) Prompt user for choice of hotel chain from the chain choices still available |
 | 3) User chooses a chain from the selection offered |                                                                                 |
 |                                                    | 4) Put chain marker onto tile just played to mark the chain                     |
-|                                                    | 5)System gives user a free stock of the hotel chain just made                   |                                     
+|                                                    | 5)System gives user a free stock of the hotel chain just made                   |     
+
+
+### Drawing a Tile                                
+
+| Actions by User                | Actions by System                  |
+|--------------------------------|------------------------------------|
+| 1) User requests to draw stock |                                    |
+|                                | 2) System gives User a random tile |
+|                                | 2) System gives User a random available tile |
+|                                | 3) System ends User's turn         |
