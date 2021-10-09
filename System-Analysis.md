@@ -20,5 +20,4 @@
 |                                                     | 5.) If request is valid and user has enough funds, System gives User requested stock                           |
 |                                                     | 6.) If purchases this turn are less than 3 stocks, System requests if User would like to make another purchase |
 | 7.) User answers in the affirmative or the negative |                                                                                                                |
-|                                                     | 8.) If User answers in affirmative, System goes back to Step 2.)                                               |
-|                                                     
+|                                                     | 8.) If User answers in affirmative, System goes back to Step 2.)                                               |                                           
