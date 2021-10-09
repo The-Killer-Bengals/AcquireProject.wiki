@@ -47,12 +47,10 @@
 |                                                                  | 4) Pay out primary and secondary shareholders                                                                                                                                                                                                                                                            |
 |                                                                  | 5) Asks shareholders whether they want to hold, trade or sell stocks.  Show reference chart and calculate how much money they gain by selling                                                                                                                                                            |
 | 6) Player decides what they want to do                           |                                                                                                                                                                                                                                                                                                          |
-|                                                                  | 7)
-- If user decides to hold stock, the stock has no value until chain becomes active again.  
-- If user decides to trade, they can get one stock of the chain the that acquired the old chain for two of the acquired chain.
-- If user decides to sell, the bank pays the user amount based on reference table. |
-|                                                                  | 8) System makes acquired chains available again                                                                                                                                                                                                                                                           |
-|                                                    | 5)System gives user a free stock of the hotel chain just made                   |     
+|                                                                  | 7) If user decides to hold stock, the stock has no value until chain becomes active again.   
+|                                                                  |   If user decides to trade, they can get one stock of the chain the that acquired the old chain for two of the acquired chain. 
+|                                                                  |   If user decides to sell, the bank pays the user amount based on reference table. |
+|                                                                  | 8) System makes acquired chains available again                                                                                                                                                                                                                                                           
 
 
 ### Drawing a Tile                                
