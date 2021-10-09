@@ -57,4 +57,5 @@
 |-------------------------------------------------------------------------------------------------------------------|
 | 1) If a player places a tile that does not perform a merge, grow a chain, or found a chain no effect takes place. |
 | 2) If multiple mergers would take place the two biggest are merged first.                                         |
-| 3) If no moves are legal a player may discard their entire hand, draw 6 new tiles and continue their turn         |                                                                             
+| 3) If no moves are legal a player may discard their entire hand, draw 6 new tiles and continue their turn         |  
+| 4) If a player has no money they continue to take their turn and must wait for a merge to make more money         |                                                                           
