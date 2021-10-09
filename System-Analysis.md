@@ -28,5 +28,5 @@
 | Actions by User                | Actions by System                  |
 |--------------------------------|------------------------------------|
 | 1) User requests to draw stock |                                    |
-|                                | 2) System gives User a random tile |
+|                                | 2) System gives User a random available tile |
 |                                | 3) System ends User's turn         |
