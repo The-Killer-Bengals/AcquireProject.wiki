@@ -10,10 +10,30 @@ Then: The computer creates 4 player accounts and gives each one $6,000
 
 ### Founding a New Chain
 
+Given:
+When:
+Then:
+
 ### Merging Chains
+
+Given:
+When:
+Then:
 
 ### Drawing a Tile
 
+Given:
+When:
+Then:
+
 ### Ending the Game
 
+Given:
+When:
+Then:
+
 ### Saving the Game
+
+Given:
+When:
+Then:
