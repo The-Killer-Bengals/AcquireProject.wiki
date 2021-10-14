@@ -24,9 +24,15 @@ Then: The computer places the FESTIVAL chain tile on A2 and A3 and player 1 rece
 
 ### Merging Chains
 
-Given:
-When:
-Then:
+Given: The FESTIVAL chain is of size 4 and the IMPERIAL chain is of size 10\
+When: Player 5 places C3 which connects the FESTIVAL and IMPERIAL\
+Then: The IMPERIAL chain acquires the FESTIVAL chain\
+\
+Given: Player 1 has 5 stock in the TOWER chain, and player 3 has 4 stock, and no other players have stock in the TOWER chain and the TOWER chain is of size 10\
+When: TOWER is acquired by AMERICAN\
+Then: Player 1 receives $8,000 primary shareholders bonus, and Player 3 receives $4,000 secondary shareholders bonus\
+\
+
 
 ### Drawing a Tile
 
