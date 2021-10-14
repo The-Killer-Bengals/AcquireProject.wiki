@@ -30,8 +30,8 @@ Then:
 
 ### Drawing a Tile
 
-Given: Player would like to draw a tile/
-When: There are still tiles left to give out/
+Given: Player would like to draw a tile\
+When: There are still tiles left to give out\
 Then: The player is given a random tile out of those remaining
 
 ### Ending the Game
