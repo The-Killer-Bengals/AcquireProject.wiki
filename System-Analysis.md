@@ -2,15 +2,16 @@
 
 ## Use Cases
 
-### Starting the Game
+### Start Game
 
-| Actions by User                      | Actions by System                                                                                                                                   |
-|--------------------------------------|-----------------------------------------------------------------------------------------------------------------------------------------------------|
-| 1) User opens program                |                                                                                                                                                     |
-|                                      | 2) System prompts for how many people will play                                                                                                      |
-| 3) User enters the number of players |                                                                                                                                                     |
-|                                      | 4) System creates player accounts, gives each player $6,000, creates a blank game board, decides who goes first, gives each player 6 starting tiles |
-
+| 1) User opens program and selects "Start Game"                  |                                                                                                                                                     |
+|-----------------------------------------------------------------|-----------------------------------------------------------------------------------------------------------------------------------------------------|
+|                                                                 | 2) System checks if there is already a saved game. If there is, ask the user if they want to open it. If there isn't, go to step (5).               |
+| 3) User selects "Yes"/"No" whether they want to play saved game |                                                                                                                                                     |
+|                                                                 | 4) If "Yes", load the game. If "No", go to step (5).                                                                                                |
+|                                                                 | 5) System prompts for how many people will play.                                                                                                    |
+| 6) User enters the number of players                            |                                                                                                                                                     |
+|                                                                 | 7) System creates player accounts, gives each player $6,000, creates a blank game board, decides who goes first, gives each player 6 starting tiles |
 
 ### Buying Stock
 
