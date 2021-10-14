@@ -37,3 +37,9 @@ Then:
 Given:
 When:
 Then:
+
+### Loading a Saved Game
+
+Given:
+When:
+Then:
