@@ -4,8 +4,9 @@
 
 ### Start Game
 
-| 1) User opens program and selects "Start Game"                  |                                                                                                                                                     |
+| Actions by User                                                 | Actions by Program                                                                                                                                  |
 |-----------------------------------------------------------------|-----------------------------------------------------------------------------------------------------------------------------------------------------|
+| 1) User opens program and selects "Start Game"                  |                                                                                                                                                     |
 |                                                                 | 2) System checks if there is already a saved game. If there is, ask the user if they want to open it. If there isn't, go to step (5).               |
 | 3) User selects "Yes"/"No" whether they want to play saved game |                                                                                                                                                     |
 |                                                                 | 4) If "Yes", load the game. If "No", go to step (5).                                                                                                |
