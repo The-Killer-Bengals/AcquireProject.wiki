@@ -30,8 +30,7 @@ Then: The IMPERIAL chain acquires the FESTIVAL chain\
 \
 Given: Player 1 has 5 stock in the TOWER chain, and player 3 has 4 stock, and no other players have stock in the TOWER chain and the TOWER chain is of size 10\
 When: TOWER is acquired by AMERICAN\
-Then: Player 1 receives $8,000 primary shareholders bonus, and Player 3 receives $4,000 secondary shareholders bonus\
-\
+Then: Player 1 receives $8,000 primary shareholders bonus, and Player 3 receives $4,000 secondary shareholders bonus
 
 
 ### Drawing a Tile
@@ -48,7 +47,7 @@ Then: The player is given a random tile out of those remaining
 \
 **Given:** Player 3 has 41 tiles controlled\
 **When:** Player 3 would not like to end the game\
-**Then:** The computer does not continue
+**Then:** The computer does continues the game
 
 ### Saving the Game
 
