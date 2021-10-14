@@ -42,9 +42,13 @@ Then: The player is given a random tile out of those remaining
 
 ### Ending the Game
 
-Given:
-When:
-Then:
+**Given:** Player 3 has 41 tiles controlled\
+**When:** Player 3 would like to end the game\
+**Then:** The computer ends the game\
+\
+**Given:** Player 3 has 41 tiles controlled\
+**When:** Player 3 would not like to end the game\
+**Then:** The computer does not continue
 
 ### Saving the Game
 
