@@ -18,9 +18,9 @@ Then: The computer voids the transaction and player 3 is charged nothing and pla
 
 ### Founding a New Chain
 
-Given:
-When:
-Then:
+Given: There is a tile on space A2 and there are no tiles next to A2/
+When: Player 1 places a tile on A3 and chooses to found the FESTIVAL chain
+Then: The computer places the FESTIVAL chain tile on A2 and A3 
 
 ### Merging Chains
 
