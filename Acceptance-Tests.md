@@ -8,7 +8,7 @@ Then: The computer creates 4 player accounts and gives each one $6,000
 
 ### Buying Stock
 
-Given: The SACKSON Chain has is of size 10 and player 2 has $4,000\
+Given: The SACKSON Chain is of size 10 and player 2 has $4,000\
 When: Player 2 buys 2 stock in SACKSON\
 Then: Player 2 is charged $1,200 and receives 2 stock in SACKSON\
 \
