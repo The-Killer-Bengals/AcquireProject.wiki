@@ -2,9 +2,27 @@
 
 ### Starting the Game
 
-**Given:** 4 people want to play the game\
+**Given:** The "Start Game" button has been clicked\
+**And:** 4 people want to play a new game\
 **When:** The players ask for a 4 person game\
 **Then:** The computer creates 4 player accounts and gives each one $6,000
+
+### Saving the Game
+
+**Given:** The "Save Game" button has been clicked\
+**When:** The player(s) chooses the option of saving the newest game\
+**Then:** The previous game file is overwritten with the newest game state 
+
+### Exiting the Game 
+
+**When:** The "Exit" button is clicked and the user isn't saving the game\
+**Then:** The system exits without saving
+
+### Loading a Saved Game
+
+**Given:** The players have loaded the program and have selected "Start Game"\
+**When:** The players click on "Load Saved Game"\
+**Then:** The system loads the saved game state
 
 ### Buying Stock
 
@@ -49,14 +67,3 @@
 **When:** Player 3 would not like to end the game\
 **Then:** The computer does continues the game
 
-### Saving the Game
-
-Given:\
-When:\
-Then:
-
-### Loading a Saved Game
-
-Given:
-When:
-Then:
