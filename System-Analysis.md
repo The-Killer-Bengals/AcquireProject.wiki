@@ -25,8 +25,12 @@
 |                                | 4) If the user wants to save, the system saves the game |
 |                                | 5) System exits                                         |
 
+### Loading a Game
 
-
+| Actions by User                           | Actions by System                                               |
+|-------------------------------------------|-----------------------------------------------------------------|
+| 1) User selects the option to load a game |                                                                 |
+|                                           | 2) System loads the state of the game since the last use case.  |
 
 ### Buying Stock
 
