@@ -46,10 +46,21 @@
 **When:** Player 5 places C3 which connects the FESTIVAL and IMPERIAL\
 **Then:** The IMPERIAL chain acquires the FESTIVAL chain\
 \
+**Given:** The FESTIVAL chain is of size 4, the IMPERIAL chain is of size 10, and the AMERICAN chain is of size 15\
+**When:** Player 2 places A4 which connects all three chains\
+**Then:** AMERICAN acquires IMPERIAL and then acquires FESTIVAL\
+\
 **Given:** Player 1 has 5 stock in the TOWER chain, and player 3 has 4 stock, and no other players have stock in the TOWER chain and the TOWER chain is of size 10\
 **When:** TOWER is acquired by AMERICAN\
-**Then:** Player 1 receives $8,000 primary shareholders bonus, and Player 3 receives $4,000 secondary shareholders bonus
-
+**Then:** Player 1 receives $8,000 primary shareholders bonus, and Player 3 receives $4,000 secondary shareholders bonus\
+\
+**Given:** FESTIVAL is being acquired by AMERICAN and Player 1 has 4 FESTIVAL stock\
+**When:** Player 1 chooses to trade all their FESTIVAL stock for AMERICAN\
+**Then:** Player 1 receives 2 stock of AMERICAN\
+\
+**Given:** TOWER, size 4, is being acquired by IMPERIAL and Player 4 has 3 TOWER stock\
+**When:** Player 4 decides to sell their stock\
+**Then:** Player 4 receives $1800 (3 X 600)\
 
 ### Drawing a Tile
 
