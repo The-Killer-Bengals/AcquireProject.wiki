@@ -15,7 +15,7 @@
 
 ### Exiting the Game 
 
-**Given** The user hasn't saved the game\
+**Given** The "Save Game" button has not been clicked\
 **When:** The "Exit" button is clicked\
 **Then:** The system exits without saving
 
