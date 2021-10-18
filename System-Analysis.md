@@ -99,3 +99,6 @@
 | 2) If multiple mergers would take place the two biggest are merged first.                                         |
 | 3) If no moves are legal a player may discard their entire hand, draw 6 new tiles and continue their turn         |  
 | 4) If a player has no money they continue to take their turn and must wait for a merge to make more money         |                                                                           
+
+## Use Case Diagram
+![UseCaseDiagram](UseCase1.png)
