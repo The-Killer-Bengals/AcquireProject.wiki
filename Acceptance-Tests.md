@@ -2,8 +2,7 @@
 
 ### Starting the Game
 
-**Given:** The "Start Game" button has been clicked\
-**And:** 4 people want to play a new game\
+**Given:** The "Start Game" button has been clicked and 4 people want to play a new game\
 **When:** The players ask for a 4 person game\
 **Then:** The computer creates 4 player accounts and gives each one $6,000
 
