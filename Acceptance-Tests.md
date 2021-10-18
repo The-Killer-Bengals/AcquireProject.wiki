@@ -15,7 +15,8 @@
 
 ### Exiting the Game 
 
-**When:** The "Exit" button is clicked and the user isn't saving the game\
+**Given** The user hasn't saved the game\
+**When:** The "Exit" button is clicked\
 **Then:** The system exits without saving
 
 ### Loading a Saved Game
