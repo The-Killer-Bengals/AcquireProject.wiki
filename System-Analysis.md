@@ -101,4 +101,4 @@
 | 4) If a player has no money they continue to take their turn and must wait for a merge to make more money         |                                                                           
 
 ## Use Case Diagram
-<img src="
+![UseCase1](https://user-images.githubusercontent.com/90481627/137667090-aaff5b8c-d3ce-47b1-9f23-22ec2e1c1799.png)
