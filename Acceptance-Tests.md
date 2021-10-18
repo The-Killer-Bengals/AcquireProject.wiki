@@ -18,7 +18,7 @@
 **When:** The "Exit" button is clicked\
 **Then:** The system exits without saving
 
-### Loading the Game
+### Loading a Game
 
 **Given:** The players have loaded the program and have selected "Start Game"\
 **When:** The players click on "Load Saved Game"\
