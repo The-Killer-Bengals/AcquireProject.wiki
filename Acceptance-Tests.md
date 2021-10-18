@@ -76,5 +76,5 @@
 \
 **Given:** Player 3 has 41 tiles controlled\
 **When:** Player 3 would not like to end the game\
-**Then:** The computer does continues the game
+**Then:** The computer continues the game
 
