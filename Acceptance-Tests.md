@@ -60,7 +60,7 @@
 \
 **Given:** TOWER, size 4, is being acquired by IMPERIAL and Player 4 has 3 TOWER stock\
 **When:** Player 4 decides to sell their stock\
-**Then:** Player 4 receives $1800 (3 X 600)\
+**Then:** Player 4 receives $1800 (3 X 600)
 
 ### Drawing a Tile
 
