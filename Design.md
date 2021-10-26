@@ -1,6 +1,6 @@
 ## Sequence Diagrams
 
-###Starting the Game
+### Starting the Game
 
 ### Saving the Game
 
