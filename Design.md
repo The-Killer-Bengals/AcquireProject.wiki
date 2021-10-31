@@ -30,9 +30,9 @@
 ### Main Menu
 ![Acquire main menu ui](https://user-images.githubusercontent.com/35161318/139602933-4a4fabef-81b0-4d3b-adda-c840f5fc9faf.png)
 
-## Game Board
+### Game Board
 ![Acquire gameboard ui](https://user-images.githubusercontent.com/35161318/139603205-c429a7fc-7e59-45a5-ba22-0b83d0379787.png)
 
-## Action Menus
+### Action Menus
 These menus get swapped out in the action box depending on the current game state
 ![Acquire action menu ui](https://user-images.githubusercontent.com/35161318/139602921-44a72cfd-db9f-4b95-8094-2318ed1966fd.png)
