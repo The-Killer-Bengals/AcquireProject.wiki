@@ -3,8 +3,6 @@
 ### Starting the Game
 ![Starting the Game](https://user-images.githubusercontent.com/90481627/139604448-54431e2c-d32b-4114-ba7e-833241f37f58.png)
 
-### Saving the Game
-
 ### Exiting the Game
 ![Exiting the Game](https://user-images.githubusercontent.com/90481627/139604444-e3ff4787-d54c-4b96-acc2-0ae35d125c11.png)
 
@@ -15,6 +13,8 @@
 ![Buy Stock](https://user-images.githubusercontent.com/90481627/138797631-3064814c-0558-4b75-90f3-e9f4911d74eb.png)
 
 ### Founding a New Chain
+![Founding a Chain](https://user-images.githubusercontent.com/90481627/139604687-f1c067da-1418-4e09-b9d5-09958fe7b789.png)
+
 
 ### Merging Chain
 ![Performing a Merge](https://user-images.githubusercontent.com/90481627/139604440-d77e90d2-578c-4bb8-a550-91cd22e67de8.png)
