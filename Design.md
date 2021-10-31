@@ -26,7 +26,7 @@
 ![Acquire main menu ui](https://user-images.githubusercontent.com/35161318/139602933-4a4fabef-81b0-4d3b-adda-c840f5fc9faf.png)
 
 ## Game Board
-![Acquire gameboard ui](https://user-images.githubusercontent.com/35161318/139602896-8f73cec6-3196-42c4-ae89-047d35a873ba.png)
+![Acquire gameboard ui](https://user-images.githubusercontent.com/35161318/139603205-c429a7fc-7e59-45a5-ba22-0b83d0379787.png)
 
 ## Action Menus
 These menus get swapped out in the action box depending on the current game state
