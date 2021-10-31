@@ -23,7 +23,7 @@
 ## UI Design
 
 ### Main Menu
-![Acquire action menu ui](https://user-images.githubusercontent.com/35161318/139602881-3a648208-00ee-4b88-878a-190b1f238aab.png)
+![Acquire main menu ui](https://user-images.githubusercontent.com/35161318/139602933-4a4fabef-81b0-4d3b-adda-c840f5fc9faf.png)
 
 ## Game Board
 ![Acquire gameboard ui](https://user-images.githubusercontent.com/35161318/139602896-8f73cec6-3196-42c4-ae89-047d35a873ba.png)
