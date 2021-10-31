@@ -1,12 +1,15 @@
 ## Sequence Diagrams
 
 ### Starting the Game
+![Starting the Game](https://user-images.githubusercontent.com/90481627/139604448-54431e2c-d32b-4114-ba7e-833241f37f58.png)
 
 ### Saving the Game
 
 ### Exiting the Game
+![Exiting the Game](https://user-images.githubusercontent.com/90481627/139604444-e3ff4787-d54c-4b96-acc2-0ae35d125c11.png)
 
 ### Loading a Game
+![Loading Game](https://user-images.githubusercontent.com/90481627/139604445-709315e4-72a4-4884-8d95-d42914944b4e.png)
 
 ### Buying Stock
 ![Buy Stock](https://user-images.githubusercontent.com/90481627/138797631-3064814c-0558-4b75-90f3-e9f4911d74eb.png)
@@ -14,11 +17,13 @@
 ### Founding a New Chain
 
 ### Merging Chain
+![Performing a Merge](https://user-images.githubusercontent.com/90481627/139604440-d77e90d2-578c-4bb8-a550-91cd22e67de8.png)
 
 ### Drawing a Tile
+![Draw Tile](https://user-images.githubusercontent.com/90481627/139604443-3cfc05ba-d9d8-49ad-8bf4-6bdfce8731fe.png)
 
 ### Ending the Game
-
+![Sequence End Game](https://user-images.githubusercontent.com/90481627/139604446-e542c968-2531-4a18-821b-8b488749bd92.png)
 
 ## UI Design
 
