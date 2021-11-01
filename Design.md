@@ -43,4 +43,4 @@ These menus get swapped out in the action box depending on the current game stat
 ## Design Patterns
 * Singleton Pattern - Loader class. There should only ever be one loader object. Since Loader doesn't have any fields that must be kept private, it is a good choice for Singleton.
 * Facade Pattern - Game class. The Game class hides the game's logic from the menu classes and the App class.
-* Iterator Pattern - HotelChain class. Each HotelChain objects has a list of tiles that need to be kept track of. We will implement the iterator interface in this class. 
+* Iterator Pattern - HotelChain class. Each HotelChain object has a list of tiles that need to be kept track of. We will implement the iterator interface in this class. 
