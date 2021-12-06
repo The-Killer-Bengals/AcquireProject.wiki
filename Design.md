@@ -3,9 +3,6 @@
 ### Starting the Game
 ![Starting the Game](https://user-images.githubusercontent.com/90481627/139604448-54431e2c-d32b-4114-ba7e-833241f37f58.png)
 
-### Exiting the Game
-![Exiting the Game](https://user-images.githubusercontent.com/90481627/139604444-e3ff4787-d54c-4b96-acc2-0ae35d125c11.png)
-
 ### Loading a Game
 ![Loading Game](https://user-images.githubusercontent.com/90481627/139604445-709315e4-72a4-4884-8d95-d42914944b4e.png)
 
